@@ -1,0 +1,11 @@
+Carpeta para crsrdsespa.github.io/fiesta-de-reyes/
+
+1. Agrega aquí la miniatura que descargaste de la página "Miniatura Fiesta de Reyes",
+   con el nombre exacto:  miniatura.png
+2. Sube toda esta carpeta (fiesta-de-reyes) al repositorio de crsrdsespa.github.io.
+3. Enlace para compartir:  https://crsrdsespa.github.io/fiesta-de-reyes/
+   (lleva directo al registro en Rock y muestra la miniatura al compartirlo).
+
+Las otras imágenes son las de los correos:
+   encabezado.jpg, banderitas-confeti.png, confeti-fondo.png
+Los archivos "-para-enviar.html" de los correos ya apuntan a estas direcciones.
